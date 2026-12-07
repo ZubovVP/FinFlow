@@ -6,9 +6,8 @@ public final class ReferenceNormalizer {
     }
 
     public static String normalize(String reference) {
-        if (reference == null || reference.isBlank()) {
+        if (reference == null || reference.isBlank())
             throw new IllegalArgumentException("reference cannot be blank");
-        }
         return reference.strip();
     }
 }
