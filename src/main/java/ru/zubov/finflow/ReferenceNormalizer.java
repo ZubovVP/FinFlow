@@ -9,6 +9,6 @@ public final class ReferenceNormalizer {
         if (reference == null || reference.isBlank()) {
             throw new IllegalArgumentException("reference cannot be blank");
         }
-        return reference;
+        return reference.strip();
     }
 }
