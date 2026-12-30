@@ -13,7 +13,7 @@ public final class Mappers {
             throw new IllegalArgumentException();
         }
 
-        ArrayList<T> result = new ArrayList<>(sources.size());
+        List<T> result = new ArrayList<>(sources.size());
 
         for (S s : sources) {
             if (s == null) {
